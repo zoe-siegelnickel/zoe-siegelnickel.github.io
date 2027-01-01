@@ -1,2 +1,2 @@
-# -zoe-siegelnickel.github.io
+# zoe-siegelnickel.github.io
 Personal academic website
